@@ -4,9 +4,9 @@ import { Link } from 'react-router-dom';
 import { Sparkles, ArrowRight } from 'lucide-react';
 import { cn } from '../../utils/cn';
 
-import banner1 from '../../assets/hero images/banner1.jpeg';
-import banner2 from '../../assets/hero images/banner2.jpeg';
-import banner3 from '../../assets/hero images/banner3.jpeg';
+import banner1 from '../../assets/hero images/banner1.jpg';
+import banner2 from '../../assets/hero images/banner2.jpg';
+import banner3 from '../../assets/hero images/banner3.jpg';
 
 const banners = [banner1, banner2, banner3];
 
