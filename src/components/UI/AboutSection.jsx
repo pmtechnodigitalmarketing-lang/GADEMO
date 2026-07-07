@@ -123,7 +123,7 @@ const AboutSection = () => {
                 "Astrology is not about predicting fate, but empowering your soul's journey with clarity and purpose."
               </p>
               <h4 className="text-primary font-bold uppercase tracking-[0.2em] text-sm mt-5">
-                — Pandith Saidev
+                — Name(Astro)
               </h4>
             </motion.div>
 
@@ -150,7 +150,7 @@ const AboutSection = () => {
               </motion.div>
 
               <motion.h2 variants={fadeUp} className="text-3xl md:text-5xl font-heading font-bold mb-3 text-gray-900 tracking-[0.5px]">
-                Pandith Saidev
+                Name(Astro)
               </motion.h2>
               <motion.p variants={fadeUp} className="text-lg md:text-xl text-primary font-semibold mb-6 tracking-[0.3px]">
                 Master Vedic Astrologer & Spiritual Guide

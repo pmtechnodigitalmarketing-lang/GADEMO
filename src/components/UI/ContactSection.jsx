@@ -75,9 +75,9 @@ const ContactSection = () => {
             className="lg:col-span-2 flex flex-col gap-8"
           >
             {[
-              { icon: Phone, title: "Phone", info: "+1 (868) 393-9666" },
-              { icon: MessageCircle, title: "WhatsApp", info: "+1 (868) 393-9666" },
-              { icon: Mail, title: "Email", info: "pandithsaidevtt123@gmail.com" },
+              { icon: Phone, title: "Phone", info: "Mobile-No" },
+              { icon: MessageCircle, title: "WhatsApp", info: "Mobile-No" },
+              { icon: Mail, title: "Email", info: "mail-id " },
               { icon: MapPin, title: "Office Address", info: "2 Jubilee St, Tunapuna, Trinidad & Tobago" },
               { icon: Clock, title: "Working Hours", info: "Mon-Sat: 10:00 AM - 8:00 PM (PST)" },
             ].map((item, idx) => (

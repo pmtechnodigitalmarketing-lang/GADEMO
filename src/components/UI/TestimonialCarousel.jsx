@@ -17,7 +17,7 @@ const testimonials = [
     name: "Marcus T.",
     location: "Penal–Debe",
     service: "Business Astrology",
-    review: "I turn to Pandith Saidev for all major life decisions. The intuitive clarity provided during the business astrology sessions is unmatched and incredibly grounding.",
+    review: "I turn to Name(Astro) for all major life decisions. The intuitive clarity provided during the business astrology sessions is unmatched and incredibly grounding.",
     photo: "https://randomuser.me/api/portraits/men/32.jpg"
   },
   {

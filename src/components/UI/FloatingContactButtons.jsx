@@ -12,7 +12,7 @@ const WhatsAppIcon = ({ className }) => (
 
 const leftButtons = [
   { 
-    id: 'email', icon: Mail, label: 'Email Us', href: 'mailto:pandithsaidevtt123@gmail.com', 
+    id: 'email', icon: Mail, label: 'Email Us', href: 'mailto:mail-id ', 
     gradient: 'bg-gradient-to-tr from-[#D44638] to-[#EA4335]', 
     shadow: 'shadow-[0_4px_15px_rgba(234,67,53,0.3)] group-hover/fbtn:shadow-[0_8px_25px_rgba(234,67,53,0.5)]'
   },

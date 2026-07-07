@@ -52,7 +52,7 @@ function App() {
   return (
     <Router>
       <SEO 
-        title="Pandith Saidev | Premium Astrologer"
+        title="Name(Astro) | Premium Astrologer"
         description="Discover your true path with our premium astrological insights and spiritual guidance."
       />
       <div className="min-h-screen flex flex-col overflow-hidden">

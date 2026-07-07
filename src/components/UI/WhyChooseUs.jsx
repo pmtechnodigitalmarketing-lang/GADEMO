@@ -92,7 +92,7 @@ const WhyChooseUs = () => {
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-transparent via-accent-gold to-transparent mb-6" />
           <p className="text-gray-600 text-lg font-light leading-relaxed max-w-2xl text-center">
-            Experience unparalleled cosmic guidance rooted in authenticity, precision, and unwavering spiritual dedication to illuminate your life's path with Pandith Saidev.
+            Experience unparalleled cosmic guidance rooted in authenticity, precision, and unwavering spiritual dedication to illuminate your life's path with Name(Astro).
           </p>
         </motion.div>
 

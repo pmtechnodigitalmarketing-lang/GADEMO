@@ -47,13 +47,13 @@ const Footer = () => {
           
           {/* Brand & Social (Spans 4) */}
           <div className="lg:col-span-4 flex flex-col">
-            <a href="#" aria-label="Pandith Saidev Homepage" className="group mb-6 w-max block">
+           {/*<a href="#" aria-label="Name(Astro) Homepage" className="group mb-6 w-max block">
               <img 
                 src={logoImg} 
-                alt="Pandith Saidev" 
+                alt="Name(Astro)" 
                 className="h-[80px] md:h-[100px] w-auto object-contain group-hover:scale-105 transition-transform duration-500" 
               />
-            </a>
+            </a>*/}
             <p className="text-gray-600 leading-relaxed font-light mb-8 max-w-sm">
               Illuminating your cosmic path with authentic Vedic wisdom, precise astrological insights, and unwavering spiritual dedication.
             </p>
@@ -133,7 +133,7 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-gray-200 flex flex-col md:flex-row justify-between items-center gap-6">
           <p className="text-gray-500 text-[15px] font-light">
-            &copy; {new Date().getFullYear()} Pandith Saidev Astrology. All rights reserved.
+            &copy; {new Date().getFullYear()} Name(Astro) Astrology. All rights reserved.
           </p>
           
           <div className="flex items-center gap-6 text-[15px] font-light text-gray-500">

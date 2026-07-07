@@ -5,7 +5,7 @@ const AnnouncementBar = () => {
   const marqueeText = (
     <span className="text-white font-bold text-[13px] md:text-[15px] tracking-[0.5px] drop-shadow-md flex items-center">
       <span className="text-[#FFF2D7] drop-shadow-[0_0_8px_rgba(255,255,255,0.5)] mr-1">
-        Sai Dev
+        name
       </span>
       – Best World Renowned Astrologer & Psychic Reader, Trinidad. Generation to Generation Astrologer – 
       <span className="text-[#FFF2D7] ml-1">Now 29th Generation Astrologer.</span>

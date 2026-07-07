@@ -26,7 +26,7 @@ const SEO = ({ title, description, name, type }) => {
         {JSON.stringify({
           "@context": "https://schema.org",
           "@type": "ProfessionalService",
-          "name": "Pandith Saidev Astrology",
+          "name": "Name(Astro) Astrology",
           "description": "Discover your true path with our premium astrological insights and spiritual guidance.",
           "image": "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&q=80&w=1200",
           "url": "https://lumina-astrology.com",

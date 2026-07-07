@@ -76,16 +76,16 @@ const Header = () => {
         <div className="w-10 xl:hidden shrink-0" />
 
         {/* Logo Section */}
-        <Link to="/" className="flex items-center justify-center group absolute left-1/2 -translate-x-1/2 xl:static xl:translate-x-0 xl:left-auto z-10">
+      { /* <Link to="/" className="flex items-center justify-center group absolute left-1/2 -translate-x-1/2 xl:static xl:translate-x-0 xl:left-auto z-10">
           <img 
             src={logoImg} 
-            alt="Pandith Saidev" 
+            alt="Name(Astro)" 
             className={cn(
               "w-auto transition-transform duration-500 object-contain group-hover:scale-105",
               isScrolled ? "h-[65px]" : "h-[85px]"
             )}
           />
-        </Link>
+        </Link> */ }
 
         {/* Desktop Nav */}
         <nav className="hidden xl:flex items-center gap-6">
@@ -212,7 +212,7 @@ const Header = () => {
               <Phone className="w-5 h-5 text-primary mb-1" />
               <span className="text-[10px] font-semibold text-gray-600">Call</span>
             </a>
-            <a href="mailto:pandithsaidevtt123@gmail.com" className="flex flex-col items-center justify-center py-3 bg-white rounded-2xl shadow-sm border border-gray-100 hover:border-accent-gold/50 transition-colors">
+            <a href="mailto:mail-id " className="flex flex-col items-center justify-center py-3 bg-white rounded-2xl shadow-sm border border-gray-100 hover:border-accent-gold/50 transition-colors">
               <Mail className="w-5 h-5 text-primary mb-1" />
               <span className="text-[10px] font-semibold text-gray-600">Email</span>
             </a>
